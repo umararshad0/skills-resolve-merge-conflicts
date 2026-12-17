@@ -1,16 +1,20 @@
-# Resolve Merge Conflicts
+## Review
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+<img src=https://octodex.github.com/images/benevocats.jpg alt=celebrate width=300 align=right>
 
-Hey umararshad0!
+Congratulations! You've successfully completed the **Resolve Merge Conflicts** exercise. 🎉
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+You've learned essential skills for collaborative development on GitHub:
 
-Remember, it's self-paced so feel free to take a break! ☕️
+- **Understanding merge conflicts**: You now know why conflicts occur when multiple people edit the same file
+- **Identifying conflicts**: You can recognize when GitHub detects merge conflicts in pull requests
+- **Resolving conflicts**: You've practiced using GitHub's web editor to manually resolve conflicts by choosing which changes to keep
+- **Merging successfully**: You completed the workflow by merging your pull request after resolving conflicts
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/umararshad0/skills-resolve-merge-conflicts/issues/1)
+### What's next?
 
----
+Check out other [GitHub Skills exercises](https://learn.github.com/skills).
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
+- [GitHub Pages](https://github.com/skills/github-pages) - Publish your own static website
+- [Communicate using Markdown](https://github.com/skills/communicate-using-markdown) - Improve your communication skills
+- [Getting Started with GitHub Copilot](https://github.com/skills/getting-started-with-github-copilot) - Learn, build, debug and ship faster with GitHub Copilot
